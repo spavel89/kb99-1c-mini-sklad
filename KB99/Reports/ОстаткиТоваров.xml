@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<Report uuid="b98896bb-f609-4b37-9099-7cfc2fb01eb0">
+	<Report uuid="744d7464-8046-4a2c-ae4b-f6906d1944ed">
 		<InternalInfo>
 			<xr:GeneratedType name="ReportObject.ОстаткиТоваров" category="Object">
-				<xr:TypeId>1d271c3b-5430-4e64-9fa4-583677fa137d</xr:TypeId>
-				<xr:ValueId>1f3a8286-d336-42f1-bf83-dbca624f5f09</xr:ValueId>
+				<xr:TypeId>bca24789-bc7e-46a7-9578-bf46ad9b4fbd</xr:TypeId>
+				<xr:ValueId>d63b4953-d27c-4aa8-ae34-9c9b93983399</xr:ValueId>
 			</xr:GeneratedType>
 			<xr:GeneratedType name="ReportManager.ОстаткиТоваров" category="Manager">
-				<xr:TypeId>d7dac3cf-7073-4595-93a5-87eec0b31c0a</xr:TypeId>
-				<xr:ValueId>2a226c34-1c90-4637-8efa-bd711389b590</xr:ValueId>
+				<xr:TypeId>e9fbd8e5-4a7d-4132-96bc-8637da79ab7d</xr:TypeId>
+				<xr:ValueId>c38f71b4-cbf5-4751-84ac-f42d912c574a</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>

@@ -265,8 +265,11 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>МиниСклад</Subsystem>
+			<Subsystem>Отчеты</Subsystem>
+			<Subsystem>Настройки</Subsystem>
 			<CommonModule>РаботаСДокументамиКлиент</CommonModule>
 			<CommonModule>РаботаСДокументамиСервер</CommonModule>
+			<CommonModule>РаботаСДокументамиВызовСервера</CommonModule>
 			<Catalog>Товары</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>ЕдиницаИзмерения</Catalog>
@@ -275,11 +278,18 @@
 			<Catalog>ВидЦеныНоменклатуры</Catalog>
 			<Document>Поступление</Document>
 			<Document>Реализация</Document>
+			<Document>УстановкаЦенНоменклатуры</Document>
+			<Enum>МетодРасчетаСебестоимости</Enum>
+			<Report>ОстаткиИОбортыТоваров</Report>
+			<Report>РейтингТоваров</Report>
 			<Report>ОстаткиТоваров</Report>
+			<Report>ПродажиПоДнямНедели</Report>
 			<DataProcessor>Продажи</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
+			<InformationRegister>УчетнаяПлитика</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
+			<AccumulationRegister>ПартииТоваровНаСкладах</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

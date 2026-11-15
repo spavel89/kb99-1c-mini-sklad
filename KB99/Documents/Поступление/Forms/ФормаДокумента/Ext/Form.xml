@@ -55,7 +55,15 @@
 			<ShowCommandBar>auto</ShowCommandBar>
 			<RowFilter xsi:nil="true"/>
 			<ContextMenu name="ТоварыКонтекстноеМеню" id="22"/>
-			<AutoCommandBar name="ТоварыКоманднаяПанель" id="23"/>
+			<AutoCommandBar name="ТоварыКоманднаяПанель" id="23">
+				<ChildItems>
+					<Button name="ОдиночныйПодбор" id="207">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ОдиночныйПодбор</CommandName>
+						<ExtendedTooltip name="ОдиночныйПодборРасширеннаяПодсказка" id="208"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
 			<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="24"/>
 			<SearchStringAddition name="ТоварыСтрокаПоиска" id="25">
 				<AdditionSource>
@@ -81,6 +89,9 @@
 				<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="32"/>
 				<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="33"/>
 			</SearchControlAddition>
+			<Events>
+				<Event name="ChoiceProcessing">ТоварыОбработкаВыбора</Event>
+			</Events>
 			<ChildItems>
 				<LabelField name="ТоварыНомерСтроки" id="42">
 					<DataPath>Объект.Товары.LineNumber</DataPath>
@@ -145,6 +156,23 @@
 			</UseAlways>
 		</Attribute>
 	</Attributes>
+	<Commands>
+		<Command name="ОдиночныйПодбор" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Одиночный подбор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Одиночный подбор</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОдиночныйПодбор</Action>
+		</Command>
+	</Commands>
 	<CommandInterface>
 		<NavigationPanel>
 			<Item>

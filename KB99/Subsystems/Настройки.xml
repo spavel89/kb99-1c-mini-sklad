@@ -19,6 +19,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидЦеныНоменклатуры</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.МетодРасчетаСебестоимости</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УчетнаяПлитика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводНачальныхОстатков</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

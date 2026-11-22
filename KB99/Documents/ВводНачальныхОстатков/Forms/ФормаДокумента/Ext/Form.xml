@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="124">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="125"/>
+			<ChildItems>
+				<InputField name="Дата" id="5">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="7"/>
+				</InputField>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страница" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страница</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страница</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="СтраницаРасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<Page name="Товары" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<Table name="ДвиженияТоварыНаСкладах" id="13">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.RegisterRecords.ТоварыНаСкладах</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияТоварыНаСкладахКонтекстноеМеню" id="14"/>
+							<AutoCommandBar name="ДвиженияТоварыНаСкладахКоманднаяПанель" id="15"/>
+							<ExtendedTooltip name="ДвиженияТоварыНаСкладахРасширеннаяПодсказка" id="16"/>
+							<SearchStringAddition name="ДвиженияТоварыНаСкладахСтрокаПоиска" id="17">
+								<AdditionSource>
+									<Item>ДвиженияТоварыНаСкладах</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияТоварыНаСкладахСтрокаПоискаКонтекстноеМеню" id="18"/>
+								<ExtendedTooltip name="ДвиженияТоварыНаСкладахСтрокаПоискаРасширеннаяПодсказка" id="19"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияТоварыНаСкладахСостояниеПросмотра" id="20">
+								<AdditionSource>
+									<Item>ДвиженияТоварыНаСкладах</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияТоварыНаСкладахСостояниеПросмотраКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="ДвиженияТоварыНаСкладахСостояниеПросмотраРасширеннаяПодсказка" id="22"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияТоварыНаСкладахУправлениеПоиском" id="23">
+								<AdditionSource>
+									<Item>ДвиженияТоварыНаСкладах</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияТоварыНаСкладахУправлениеПоискомКонтекстноеМеню" id="24"/>
+								<ExtendedTooltip name="ДвиженияТоварыНаСкладахУправлениеПоискомРасширеннаяПодсказка" id="25"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ДвиженияТоварыНаСкладахНомерСтроки" id="34">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахНомерСтрокиКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахНомерСтрокиРасширеннаяПодсказка" id="36"/>
+								</InputField>
+								<InputField name="ДвиженияТоварыНаСкладахПериод" id="38">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахПериодКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахПериодРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<InputField name="ДвиженияТоварыНаСкладахВидДвижения" id="42">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.RecordType</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахВидДвиженияКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахВидДвиженияРасширеннаяПодсказка" id="44"/>
+								</InputField>
+								<InputField name="ДвиженияТоварыНаСкладахОрганизация" id="46">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахОрганизацияКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахОрганизацияРасширеннаяПодсказка" id="48"/>
+								</InputField>
+								<InputField name="ДвиженияТоварыНаСкладахСклад" id="50">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахСкладКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахСкладРасширеннаяПодсказка" id="52"/>
+								</InputField>
+								<InputField name="ДвиженияТоварыНаСкладахТовар" id="54">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.Товар</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахТоварКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахТоварРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="ДвиженияТоварыНаСкладахКоличество" id="58">
+									<DataPath>Объект.RegisterRecords.ТоварыНаСкладах.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияТоварыНаСкладахКоличествоКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ДвиженияТоварыНаСкладахКоличествоРасширеннаяПодсказка" id="60"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="Цены" id="77">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цены</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цены</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ЦеныРасширеннаяПодсказка" id="78"/>
+					<ChildItems>
+						<Table name="ДвиженияЦеныНоменклатуры" id="79">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияЦеныНоменклатурыКонтекстноеМеню" id="80"/>
+							<AutoCommandBar name="ДвиженияЦеныНоменклатурыКоманднаяПанель" id="81"/>
+							<ExtendedTooltip name="ДвиженияЦеныНоменклатурыРасширеннаяПодсказка" id="82"/>
+							<SearchStringAddition name="ДвиженияЦеныНоменклатурыСтрокаПоиска" id="83">
+								<AdditionSource>
+									<Item>ДвиженияЦеныНоменклатуры</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияЦеныНоменклатурыСтрокаПоискаКонтекстноеМеню" id="84"/>
+								<ExtendedTooltip name="ДвиженияЦеныНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="85"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияЦеныНоменклатурыСостояниеПросмотра" id="86">
+								<AdditionSource>
+									<Item>ДвиженияЦеныНоменклатуры</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияЦеныНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="87"/>
+								<ExtendedTooltip name="ДвиженияЦеныНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="88"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияЦеныНоменклатурыУправлениеПоиском" id="89">
+								<AdditionSource>
+									<Item>ДвиженияЦеныНоменклатуры</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияЦеныНоменклатурыУправлениеПоискомКонтекстноеМеню" id="90"/>
+								<ExtendedTooltip name="ДвиженияЦеныНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="91"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ДвиженияЦеныНоменклатурыНомерСтроки" id="100">
+									<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияЦеныНоменклатурыНомерСтрокиКонтекстноеМеню" id="101"/>
+									<ExtendedTooltip name="ДвиженияЦеныНоменклатурыНомерСтрокиРасширеннаяПодсказка" id="102"/>
+								</InputField>
+								<InputField name="ДвиженияЦеныНоменклатурыРегистратор" id="104">
+									<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры.Recorder</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияЦеныНоменклатурыРегистраторКонтекстноеМеню" id="105"/>
+									<ExtendedTooltip name="ДвиженияЦеныНоменклатурыРегистраторРасширеннаяПодсказка" id="106"/>
+								</InputField>
+								<InputField name="ДвиженияЦеныНоменклатурыПериод" id="108">
+									<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияЦеныНоменклатурыПериодКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ДвиженияЦеныНоменклатурыПериодРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="ДвиженияЦеныНоменклатурыНоменклатура" id="112">
+									<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияЦеныНоменклатурыНоменклатураКонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="ДвиженияЦеныНоменклатурыНоменклатураРасширеннаяПодсказка" id="114"/>
+								</InputField>
+								<InputField name="ДвиженияЦеныНоменклатурыВидЦены" id="116">
+									<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры.ВидЦены</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияЦеныНоменклатурыВидЦеныКонтекстноеМеню" id="117"/>
+									<ExtendedTooltip name="ДвиженияЦеныНоменклатурыВидЦеныРасширеннаяПодсказка" id="118"/>
+								</InputField>
+								<InputField name="ДвиженияЦеныНоменклатурыЦена" id="120">
+									<DataPath>Объект.RegisterRecords.ЦеныНоменклатуры.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДвиженияЦеныНоменклатурыЦенаКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="ДвиженияЦеныНоменклатурыЦенаРасширеннаяПодсказка" id="122"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВводНачальныхОстатков</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.ТоварыНаСкладах.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>InformationRegister.ЦеныНоменклатуры.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

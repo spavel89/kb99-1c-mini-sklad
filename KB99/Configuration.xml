@@ -595,6 +595,10 @@
 			<Role>СохранениеДанныхПользователя</Role>
 			<Role>УдаленныйДоступБазоваяФункциональность</Role>
 			<Role>ЧтениеВнешнихПользователей</Role>
+			<Role>НашАдминистратор</Role>
+			<Role>Менеджер</Role>
+			<Role>Кладовщик</Role>
+			<Role>Гость</Role>
 			<CommonTemplate>ПолучениеДереваОбработчиковОбновления</CommonTemplate>
 			<CommonModule>РаботаСДокументамиКлиент</CommonModule>
 			<CommonModule>ЖурналРегистрацииКлиент</CommonModule>
@@ -700,6 +704,7 @@
 			<CommonModule>ФизическиеЛицаКлиентСервер</CommonModule>
 			<CommonModule>ФизическиеЛицаКлиентСерверЛокализация</CommonModule>
 			<CommonModule>ОбновлениеИнформационнойБазыПроектМиниСклад</CommonModule>
+			<CommonModule>РегламентныеПроцедуры</CommonModule>
 			<CommonAttribute>ОтредактированныеПредопределенныеРеквизиты</CommonAttribute>
 			<ExchangePlan>ОбновлениеИнформационнойБазы</ExchangePlan>
 			<WebService>InterfaceVersion</WebService>
@@ -720,6 +725,8 @@
 			<ScheduledJob>ОтложенноеОбновлениеИБ</ScheduledJob>
 			<ScheduledJob>ОтправкаСерверныхОповещенийКлиентам</ScheduledJob>
 			<ScheduledJob>УдалениеУстаревшихПараметровРаботыВерсийРасширений</ScheduledJob>
+			<ScheduledJob>ОбновлениеИндексов</ScheduledJob>
+			<ScheduledJob>СлияниеИндексов</ScheduledJob>
 			<FunctionalOption>ИспользоватьВнешнихПользователей</FunctionalOption>
 			<FunctionalOption>ИспользоватьКомандуНапоминаний</FunctionalOption>
 			<FunctionalOption>ИспользоватьГруппыВнешнихПользователей</FunctionalOption>
@@ -824,6 +831,7 @@
 			<Document>Поступление</Document>
 			<Document>Реализация</Document>
 			<Document>УстановкаЦенНоменклатуры</Document>
+			<Document>ВводНачальныхОстатков</Document>
 			<DocumentJournal>ЖурналДокументов</DocumentJournal>
 			<DocumentJournal>ЖурналДокументовВыделениеСтрок</DocumentJournal>
 			<Enum>МетодРасчетаСебестоимости</Enum>
@@ -836,6 +844,7 @@
 			<Enum>ТипыДанныхКэшаПрограммныхИнтерфейсов</Enum>
 			<Enum>ФорматыВыгрузкиОбъектов</Enum>
 			<Enum>ФорматыСохраненияОтчетов</Enum>
+			<Enum>ДоступПользователей</Enum>
 			<Report>ОстаткиИОбортыТоваров</Report>
 			<Report>РейтингТоваров</Report>
 			<Report>ОстаткиТоваров</Report>

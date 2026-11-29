@@ -15,15 +15,11 @@
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
 			<Picture/>
-			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидЦеныНоменклатуры</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Enum.МетодРасчетаСебестоимости</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УчетнаяПлитика</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводНачальныхОстатков</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Constant.ПрефиксНумерации</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">ExchangePlan.Филиалы</xr:Item>
-			</Content>
+			<Content/>
 		</Properties>
-		<ChildObjects/>
+		<ChildObjects>
+			<Subsystem>Обмен</Subsystem>
+			<Subsystem>Общие</Subsystem>
+		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

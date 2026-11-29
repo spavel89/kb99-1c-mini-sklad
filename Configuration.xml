@@ -706,10 +706,12 @@
 			<CommonModule>ОбновлениеИнформационнойБазыПроектМиниСклад</CommonModule>
 			<CommonModule>РегламентныеПроцедуры</CommonModule>
 			<CommonModule>Обмен</CommonModule>
+			<CommonModule>ОбменССайтом</CommonModule>
 			<CommonAttribute>ОтредактированныеПредопределенныеРеквизиты</CommonAttribute>
 			<ExchangePlan>ОбновлениеИнформационнойБазы</ExchangePlan>
 			<ExchangePlan>Филиалы</ExchangePlan>
 			<WebService>InterfaceVersion</WebService>
+			<HTTPService>exchange</HTTPService>
 			<EventSubscription>ВыполнитьДействияПослеПолученияДанныхУзлаВРаспределеннойИнформационнойБазе</EventSubscription>
 			<EventSubscription>ЗапретитьУдалениеПредопределенныхЭлементов</EventSubscription>
 			<EventSubscription>ОбновлениеВерсииИБПередУдалениемСсылочногоОбъекта</EventSubscription>

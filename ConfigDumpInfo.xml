@@ -364,6 +364,8 @@
 		<Metadata name="CommonModule.НапоминанияПользователяСлужебныйКлиент.Module" id="8e247254-f454-4436-9b5b-a8dbb8223cc7.0" configVersion="daee2a14a10d424bb58760fbac7f474900000000"/>
 		<Metadata name="CommonModule.Обмен" id="fdc9caa8-5423-42da-820d-3c8889d1cb55" configVersion="73b05ce1d9840742b99e6740ef290be800000000"/>
 		<Metadata name="CommonModule.Обмен.Module" id="fdc9caa8-5423-42da-820d-3c8889d1cb55.0" configVersion="5c726b1b6458574b93dff71f5aff269500000000"/>
+		<Metadata name="CommonModule.ОбменССайтом" id="f2b3b12e-64c8-4204-ad2c-d4587a9a7358" configVersion="9138248c058da6478cb1375f5a8a84c800000000"/>
+		<Metadata name="CommonModule.ОбменССайтом.Module" id="f2b3b12e-64c8-4204-ad2c-d4587a9a7358.0" configVersion="307f29dfd7f06d489452c961db9cec6900000000"/>
 		<Metadata name="CommonModule.ОбновлениеИнформационнойБазы" id="87dad256-122b-4d7e-b249-a2c313a9cf33" configVersion="b85cba01653f0848a047581a8250a74c00000000"/>
 		<Metadata name="CommonModule.ОбновлениеИнформационнойБазы.Module" id="87dad256-122b-4d7e-b249-a2c313a9cf33.0" configVersion="6960401b5b25a84686e520a84b6210c800000000"/>
 		<Metadata name="CommonModule.ОбновлениеИнформационнойБазыБСП" id="57a030fb-ed57-4ffc-a462-c7bbd2435c3d" configVersion="44322867c90cce419bb83013856b880600000000"/>
@@ -1053,7 +1055,7 @@
 		<Metadata name="CommonPicture.ШтампЭлектроннойПодписи.Picture" id="e5033559-9d58-4b9b-a739-40c419e82192.0" configVersion="50f6c3bdee1b5b4b9c64255b085931c700000000"/>
 		<Metadata name="CommonTemplate.ПолучениеДереваОбработчиковОбновления" id="88b879b7-1bb3-4478-b569-35bdb5c56939" configVersion="12d3a6c35ca47c4c94f24417ddf0e2cb00000000"/>
 		<Metadata name="CommonTemplate.ПолучениеДереваОбработчиковОбновления.Template" id="88b879b7-1bb3-4478-b569-35bdb5c56939.0" configVersion="c3bf097141ae2348a1e73abfbbaf36f400000000"/>
-		<Metadata name="Configuration.ПроектМиниСклад" id="9fa124b9-119a-4105-a38f-c3c5fadcd9af" configVersion="05f1dbdbc99feb4580d1f9cef16c72f100000000"/>
+		<Metadata name="Configuration.ПроектМиниСклад" id="9fa124b9-119a-4105-a38f-c3c5fadcd9af" configVersion="547c6d574e179d4ca5873f0f86732a3500000000"/>
 		<Metadata name="Configuration.ПроектМиниСклад.ExternalConnectionModule" id="077f2e53-c4a8-438d-b33a-d3ef24286343.5" configVersion="e28d39bdd772054b92630f96360bbf2600000000"/>
 		<Metadata name="Configuration.ПроектМиниСклад.ManagedApplicationModule" id="077f2e53-c4a8-438d-b33a-d3ef24286343.6" configVersion="0f13e48417a9c94faddd77d2d32140d000000000"/>
 		<Metadata name="Configuration.ПроектМиниСклад.OrdinaryApplicationModule" id="077f2e53-c4a8-438d-b33a-d3ef24286343.0" configVersion="fe704a0932ebc543a005012df527930900000000"/>
@@ -1502,8 +1504,8 @@
 			<Metadata name="ExchangePlan.Филиалы.Attribute.Главный" id="cf02a46f-c4ae-454e-942d-dd527c657ed7"/>
 		</Metadata>
 		<Metadata name="ExchangePlan.Филиалы.Content" id="f00c4b71-cf7a-4eac-9d28-deb3e5295287.1" configVersion="6be2a94ce3dc9c4ab198f8aec55fb50000000000"/>
-		<Metadata name="ExchangePlan.Филиалы.Form.ФормаСписка" id="a45b9683-f8ac-4d4c-a365-900e0ef3df34" configVersion="b7cc72665056ee41b1af0e19c4f1b0c900000000"/>
-		<Metadata name="ExchangePlan.Филиалы.Form.ФормаСписка.Form" id="a45b9683-f8ac-4d4c-a365-900e0ef3df34.0" configVersion="a61587e12213a74b89e9ac47965ff23300000000"/>
+		<Metadata name="ExchangePlan.Филиалы.Form.ФормаСписка" id="a45b9683-f8ac-4d4c-a365-900e0ef3df34" configVersion="ed1e38e6155099499e35ec1152c3133e00000000"/>
+		<Metadata name="ExchangePlan.Филиалы.Form.ФормаСписка.Form" id="a45b9683-f8ac-4d4c-a365-900e0ef3df34.0" configVersion="d27deb74181049499a9bf8ddbee7f3a400000000"/>
 		<Metadata name="ExchangePlan.Филиалы.Form.ФормаУзла" id="c29c1806-5c11-4309-bca6-c159a144a614" configVersion="d808b94ecab106479ba3efdfdef27e3200000000"/>
 		<Metadata name="ExchangePlan.Филиалы.Form.ФормаУзла.Form" id="c29c1806-5c11-4309-bca6-c159a144a614.0" configVersion="aedb3b050feff04b91def7a1ac8b83f300000000"/>
 		<Metadata name="FunctionalOption.ИспользоватьВнешнихПользователей" id="a27a9296-46bb-49a1-8308-db675baa81d0" configVersion="24e6862bc2982547bd85e132cc7bf8a000000000"/>
@@ -1519,6 +1521,13 @@
 		<Metadata name="FunctionalOption.СтандартныеПодсистемыВАвтономномРежиме" id="5e09dc5e-bbb7-4c38-b609-940c24f63c84" configVersion="1d4fea9f36af5247ab9bce462ec635e500000000"/>
 		<Metadata name="FunctionalOption.СтандартныеПодсистемыВЛокальномРежиме" id="017b28eb-8ba9-465e-a748-20eadbeb4ea2" configVersion="a54a4152180ce94abac8c28fe5ccbdb400000000"/>
 		<Metadata name="FunctionalOption.СтандартныеПодсистемыВМоделиСервиса" id="c0bb2d66-94c9-4bc6-afd5-534075e8395b" configVersion="9f8fd6aee667824bbebe22ae4f83dafc00000000"/>
+		<Metadata name="HTTPService.exchange" id="8766932f-1bbb-483a-bd31-ab15ca633af6" configVersion="646225fd083a36429f1468a17324a0a500000000">
+			<Metadata name="HTTPService.exchange.URLTemplate.ping.Method.GET" id="124426fc-2c22-410e-b483-f9b2b8496425"/>
+			<Metadata name="HTTPService.exchange.URLTemplate.goods.Method.GET" id="129b8208-277c-4513-8f4a-4803ae6b99f9"/>
+			<Metadata name="HTTPService.exchange.URLTemplate.ping" id="c3d9295f-1fab-45d1-88d6-0510987b213d"/>
+			<Metadata name="HTTPService.exchange.URLTemplate.goods" id="d6a81166-ffd4-4000-8982-fbf8c713d045"/>
+		</Metadata>
+		<Metadata name="HTTPService.exchange.Module" id="8766932f-1bbb-483a-bd31-ab15ca633af6.0" configVersion="290fede0a5a3ed459edc99da444152ce00000000"/>
 		<Metadata name="InformationRegister.БезопасноеХранилищеДанных" id="f9f021ca-8b3e-4d10-9538-1bce7e851fdd" configVersion="e5d7c7ea2cc2424f97c9ee44a96e65e000000000">
 			<Metadata name="InformationRegister.БезопасноеХранилищеДанных.Dimension.Владелец" id="ab057ce4-ac51-4465-8aad-eadc9088c62d"/>
 			<Metadata name="InformationRegister.БезопасноеХранилищеДанных.Resource.Данные" id="bb7cf0f8-56b0-4c0d-b206-79051ba83f6d"/>
@@ -1977,7 +1986,10 @@
 		<Metadata name="Subsystem.МиниСклад.CommandInterface" id="ae6e793e-dee5-4444-81c9-2938435b9f05.1" configVersion="fa98b42ec6762f4b8ec389930c7d645300000000"/>
 		<Metadata name="Subsystem.МиниСклад.Subsystem.Документы" id="2b4c6119-3ecc-4565-accb-fe81dd9e2d62" configVersion="d9d0d6ccf6a704439ab7466827514b2d00000000"/>
 		<Metadata name="Subsystem.МиниСклад.Subsystem.Справочники" id="b9e72f1f-086c-4e7e-b36d-e859642a364d" configVersion="cb59f558dc65604e9894563a0634d5f900000000"/>
-		<Metadata name="Subsystem.Настройки" id="59337897-b96c-4ea0-b896-220e1587d91a" configVersion="44fe7bd911e41d49bde808f603ac72d500000000"/>
+		<Metadata name="Subsystem.Настройки" id="59337897-b96c-4ea0-b896-220e1587d91a" configVersion="07c6c2ad17c0444eb6e9d182e2c370f000000000"/>
+		<Metadata name="Subsystem.Настройки.Subsystem.Обмен" id="b9f3c3c2-d232-4049-afa1-bf5a2deb9013" configVersion="84a86e55840eb34d93727ddea7797eb400000000"/>
+		<Metadata name="Subsystem.Настройки.Subsystem.Обмен.CommandInterface" id="b9f3c3c2-d232-4049-afa1-bf5a2deb9013.1" configVersion="798d6043bc7a0a4ebe1a84d86da8dcd000000000"/>
+		<Metadata name="Subsystem.Настройки.Subsystem.Общие" id="ef94a510-336d-40ad-8c00-7ffe55ec85b2" configVersion="acf42a88a64e0d43a0a46b6d51670d5d00000000"/>
 		<Metadata name="Subsystem.Отчеты" id="a4e9ad43-72da-4e87-8683-c6a92b924a83" configVersion="78a15aa437fe1343a82570b87cc19a8e00000000"/>
 		<Metadata name="Subsystem.Отчеты.CommandInterface" id="a4e9ad43-72da-4e87-8683-c6a92b924a83.1" configVersion="18d72ea621fef14786301f7167a0b9b900000000"/>
 		<Metadata name="Subsystem.ПодключаемыеОтчетыИОбработки" id="7795348b-2f52-47f7-bf00-e11e5e795a43" configVersion="94191740aecc2d40b81769807fc76a4a00000000"/>
